@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment Report ZH"
+  short_description: "Write or revise Chinese Markdown experiment reports"
+  default_prompt: "Use $experiment-report-zh to write this Chinese experiment report."

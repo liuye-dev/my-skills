@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tech Notes EN"
+  short_description: "Create and refine English technical Markdown notes"
+  default_prompt: "Use $tech-notes-en for this English writing task."

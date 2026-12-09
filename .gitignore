@@ -1,7 +1,9 @@
 /*
 !/.gitignore
 !/course-learning/
-!/tech-notes/
-!/experiment-report/
+!/tech-notes-zh/
+!/tech-notes-en/
+!/experiment-report-zh/
+!/experiment-report-en/
 
 .DS_Store

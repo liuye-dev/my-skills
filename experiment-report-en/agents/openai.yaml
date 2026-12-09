@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment Report EN"
+  short_description: "Write or revise English Markdown experiment reports"
+  default_prompt: "Use $experiment-report-en for this English writing task."

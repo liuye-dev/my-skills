@@ -1,11 +1,11 @@
 ---
-name: tech-notes
-description: Create, revise, and clean up technical Markdown notes in Chinese or English. Use when turning technical material into study notes, standardizing the structure and formatting of existing notes, or removing formatting artifacts copied from note editors.
+name: tech-notes-zh
+description: Create, revise, and clean up Chinese technical Markdown notes. Use when turning technical material into study notes, standardizing the structure and formatting of existing notes, or removing formatting artifacts copied from note editors.
 ---
 
 # Technical notes
 
-Turn user-provided technical material into clear, concise, portable Markdown notes for learning and review. Write in Chinese by default or English when requested.
+Turn user-provided technical material into clear, concise, portable Markdown notes for learning and review. Write in Chinese.
 
 ## Scope and workflow
 
@@ -37,7 +37,7 @@ Use only the sections the material needs. Explicit user instructions take preced
 
 - Remove copied font settings, colors, fixed font sizes, redundant blank lines, and other formatting artifacts.
 
-- Omit terminal Chinese and English full stops in ordinary paragraphs and list items. Preserve punctuation in code, original error messages, and verbatim quotations.
+- Omit terminal Chinese full stops in ordinary paragraphs and list items. Preserve punctuation in code, original error messages, and verbatim quotations.
 
 - Add a space between Chinese text and adjacent English words, numbers, or inline code where appropriate, as in "读取 3 个文件" and "修改 `config.json` 文件".
 
@@ -57,7 +57,7 @@ Use loose-list formatting for every ordered and unordered list in generated or r
 
 ## Headings
 
-For Chinese notes, use the following hierarchy as needed; do not force every note to use all levels:
+Use the following hierarchy as needed; do not force every note to use all levels:
 
 ```markdown
 # 一、主题
@@ -69,17 +69,6 @@ For Chinese notes, use the following hierarchy as needed; do not force every not
 - Use ASCII parentheses in second- and fourth-level heading numbers, followed by one space.
 
 - Do not add an unnumbered top-level document title unless explicitly requested.
-
-For English notes, use decimal numbering that carries the parent number into each child heading:
-
-```markdown
-# 1. Topic
-## 1.1 Subtopic
-### 1.1.1 Detail
-#### 1.1.1.1 Further detail
-```
-
-Restart sibling numbering at 1 under each new parent. Use one space between the numeric prefix and heading text. The first-level prefix ends in a period; deeper prefixes have no trailing period.
 
 ## Note directory and file naming
 
@@ -119,7 +108,7 @@ Notes/
         └── 2.3 应用示例.md
 ```
 
-## Chinese and English terminology
+## English terminology in Chinese notes
 
 - When a technical term is first defined in a note, always append its standard English equivalent; include its conventional abbreviation when useful. Format it as `**中文术语**（English Term，ABBR）：定义`. Bold only the Chinese term, keeping the parentheses, English text, and abbreviation outside the bold markers. Apply the same rule in tables.
 
@@ -142,9 +131,9 @@ Example:
 ```markdown
 ## (一) [中文主题标题]
 
-**[中文技术术语]**（[Standard English Term]，[ABBR]）：[术语的简要定义]。
+**[中文技术术语]**（[Standard English Term]，[ABBR]）：[术语的简要定义]
 
-后文再次提及 **[中文技术术语]** 时，不再重复添加英文。
+后文再次提及 **[中文技术术语]** 时，不再重复添加英文
 ```
 
 ## LaTeX formulas

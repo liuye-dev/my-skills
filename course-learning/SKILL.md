@@ -5,7 +5,7 @@ description: Organize course materials into traceable page or section caches and
 
 # Course learning
 
-Support learning within a course workspace by organizing source materials and producing focused study notes. These skill instructions are written in English; write study notes in Chinese by default, following tech-notes, unless the user explicitly requests another language.
+Support learning within a course workspace by organizing source materials and producing focused study notes. These skill instructions are written in English; write study notes in Chinese by default, following tech-notes-zh, unless the user explicitly requests another language.
 
 ## Workspace and scope
 
@@ -67,7 +67,7 @@ Use loose lists in generated study notes, with exactly one blank line between si
 
 3. Review important image content directly or verify OCR against the image for the current note. Preserve dates, units, denominators, legends, and relationships; mark unclear details as uncertain instead of guessing. Keep this verification in the note-writing task and do not persist it back into cache metadata unless the task explicitly includes cache quality assurance or repair.
 
-4. Read and follow [tech-notes](../tech-notes/SKILL.md) for note formatting. If its location has changed, look it up in the available skill catalog. If it is unavailable, report the missing formatting dependency and continue independent caching work; do not claim to have followed unread instructions.
+4. Read and follow [tech-notes-zh](../tech-notes-zh/SKILL.md) for Chinese notes or [tech-notes-en](../tech-notes-en/SKILL.md) for English notes. If its location has changed, look it up in the available skill catalog. If it is unavailable, report the missing formatting dependency and continue independent caching work; do not claim to have followed unread instructions.
 
 5. Write the notes in Chinese unless the user explicitly requests otherwise. Retain necessary original-language terminology, names, quotations, code, and identifiers.
 
@@ -105,7 +105,7 @@ Use loose lists in generated study notes, with exactly one blank line between si
 
 ## Verification and delivery
 
-- Check topic coverage, source references, factual details, heading scope, and formatting against tech-notes.
+- Check topic coverage, source references, factual details, heading scope, and formatting against the selected language-specific technical-notes skill.
 
 - For caching-only tasks, return the cache index. For note-writing tasks, return the note file. Briefly explain material omissions or limitations.
 
