@@ -1,0 +1,4 @@
+interface:
+  display_name: "Course Learning"
+  short_description: "Cache course materials and write Chinese study notes"
+  default_prompt: "Use $course-learning to cache the requested course materials under cache/, keep disposable intermediates under temp/, and write Chinese notes to temp-note.md following tech-notes, without a backup unless requested."

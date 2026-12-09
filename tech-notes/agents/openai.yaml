@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tech Notes"
+  short_description: "Create and refine Chinese or English technical Markdown notes"
+  default_prompt: "Use $tech-notes to turn this material into clear, consistent Chinese technical Markdown notes."
