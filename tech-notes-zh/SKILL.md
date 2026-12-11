@@ -31,6 +31,18 @@ Use only the sections the material needs. Explicit user instructions take preced
 
 - Preserve supplied commands, code, paths, version numbers, and error messages unless the user requests a correction or modification.
 
+## English capitalization and figures
+
+- Follow [Google's capitalization guidance](https://developers.google.com/style/capitalization) for sentence case. Capitalize the first word of sentences and standalone headings or phrases; preserve proper names and conventional abbreviations. In headings, capitalize the first word after a colon and omit a terminal period. In ordinary prose, lowercase the ordinary word after a colon even when a complete clause follows; preserve the exceptions for proper names, quotations, headings, and labels such as `Note:` or `Caution:`. For an initial hyphenated word, capitalize only the first element unless a later element is a proper noun or proper adjective.
+
+- Where title case is required below, follow [Microsoft's title-style capitalization](https://learn.microsoft.com/en-us/style-guide/capitalization#title-style-capitalization). Capitalize the first and last words and major words, including verbs such as `Is`. Lowercase interior articles (`a`, `an`, `the`), prepositions of four or fewer letters, and `and`, `but`, `or`, `nor`, `yet`, `so`. Capitalize a subtitle's first word after a colon. Apply the same word rules to hyphenated components; capitalize a final component at the end of a title. Examples: `Learning with Examples`, `Learning Through Examples`, `Task-Specific Head`, and `Copy-and-Paste Support`.
+
+- In newly created or edited English figures, use title case for short titles, node names, labels, and legends, such as `Convolutional Layer`. Use sentence case for complete explanatory sentences. This figure-label convention is the user's preference, rather than Google's recommendation. A title-case label does not make adjacent explanatory prose title case; apply the sentence-case prose rules to that explanation.
+
+- Preserve the original capitalization of quotations, externally supplied work titles, and interface text. Preserve official or conventional spelling of names, abbreviations, code, identifiers, paths, and mathematical symbols; do not transform forms such as `macOS`, `PyTorch`, `CNN`, or `batch_size` to fit a casing style.
+
+- Use Microsoft title case for established English equivalents introduced with Chinese technical terms. Preserve conventional abbreviations and names. Complete English explanatory sentences use sentence case.
+
 ## Markdown and prose
 
 - Use standard Markdown by default. Use platform-specific HTML only when explicitly requested.
@@ -120,7 +132,7 @@ Notes/
 
 - Use Title Case for ordinary English term translations you supply, such as `Data Structure` and `File System`.
 
-- Preserve hyphens in hyphenated terms and capitalize their components, as in `Read-Only`.
+- Preserve hyphens and apply the Microsoft title-case rules above to each component, as in `Read-Only` and `Copy-and-Paste Support`.
 
 - Preserve conventional abbreviation and name casing, such as `API` and `CPU`.
 

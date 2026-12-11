@@ -17,6 +17,8 @@ Create or revise a Chinese Markdown experiment report from the user's assignment
 
 ## Body structure
 
+- Do not append English translations to Chinese headings. If a technical term first appears in a heading, keep the heading in Chinese and give its established English equivalent when first defining the term in the body immediately below.
+
 - Begin the body at the second-level heading. Number its sections `## 一、...`, `## 二、...`, `## 三、...`, continuing in Chinese numerals. The first-level heading is the report title and does not consume the first section number.
 
 - Within each section, use `### (一) ...`, `### (二) ...` within each second-level section, then `#### 1. ...`, `#### 2. ...` if another level is needed. Use `##### (1) ...` only when a fifth level is genuinely useful. Restart each sequence under its parent heading.
@@ -24,6 +26,18 @@ Create or revise a Chinese Markdown experiment report from the user's assignment
 - Let the experiment determine the sections. For multiple tasks, a useful pattern is one second-level section per task, with subsections for the plan, outputs and results, validation, analysis, and a short conclusion as needed. For a single task, sections such as purpose, method, results, analysis, and conclusion may read better. Do not force empty sections or a fixed number of tasks.
 
 - Pair figures, tables, and measurements with the method or question they address. Explain what each result shows and distinguish observed results from interpretation. Mark unsupported or unavailable facts as `待确认` instead of fabricating data, parameters, or verification.
+
+## English capitalization and figures
+
+- Follow [Google's capitalization guidance](https://developers.google.com/style/capitalization) for sentence case. Capitalize the first word of sentences and standalone headings or phrases; preserve proper names and conventional abbreviations. In headings, capitalize the first word after a colon and omit a terminal period. In ordinary prose, lowercase the ordinary word after a colon even when a complete clause follows; preserve the exceptions for proper names, quotations, headings, and labels such as `Note:` or `Caution:`. For an initial hyphenated word, capitalize only the first element unless a later element is a proper noun or proper adjective.
+
+- Where title case is required below, follow [Microsoft's title-style capitalization](https://learn.microsoft.com/en-us/style-guide/capitalization#title-style-capitalization). Capitalize the first and last words and major words, including verbs such as `Is`. Lowercase interior articles (`a`, `an`, `the`), prepositions of four or fewer letters, and `and`, `but`, `or`, `nor`, `yet`, `so`. Capitalize a subtitle's first word after a colon. Apply the same word rules to hyphenated components; capitalize a final component at the end of a title. Examples: `Learning with Examples`, `Learning Through Examples`, `Task-Specific Head`, and `Copy-and-Paste Support`.
+
+- In newly created or edited English figures, use title case for short titles, node names, labels, and legends, such as `Convolutional Layer`. Use sentence case for complete explanatory sentences. This figure-label convention is the user's preference, rather than Google's recommendation. A title-case label does not make adjacent explanatory prose title case; apply the sentence-case prose rules to that explanation.
+
+- Preserve the original capitalization of quotations, externally supplied work titles, and interface text. Preserve official or conventional spelling of names, abbreviations, code, identifiers, paths, and mathematical symbols; do not transform forms such as `macOS`, `PyTorch`, `CNN`, or `batch_size` to fit a casing style.
+
+- Use Microsoft title case for established English equivalents introduced with Chinese technical terms. Preserve conventional abbreviations and names. Complete English explanatory sentences use sentence case.
 
 ## Markdown and prose
 
@@ -35,7 +49,7 @@ Create or revise a Chinese Markdown experiment report from the user's assignment
 
 - Use fenced code blocks with the actual language; introduce each block with a brief sentence. Keep code, commands, parameter names, and paths faithful to the source.
 
-- Bold only terms or findings that need emphasis. When first defining a Chinese technical term, give its established English equivalent and a conventional abbreviation when useful; do not invent translations. Use Title Case for ordinary English term translations, such as `Data Structure` and `Virtual Memory`; preserve hyphens and capitalize their components, as in `Read-Only`. Preserve the conventional spelling and capitalization of proper names, abbreviations, code identifiers, parameters, paths, and commands, such as `macOS`, `LaTeX`, `CPU`, and `read_file()`.
+- Bold only terms or findings that need emphasis. When first defining a Chinese technical term, give its established English equivalent and a conventional abbreviation when useful; do not invent translations. Use Title Case for ordinary English term translations, such as `Data Structure` and `Virtual Memory`; preserve hyphens and apply the Microsoft title-case rules above to each component, as in `Read-Only` and `Copy-and-Paste Support`. Preserve the conventional spelling and capitalization of proper names, abbreviations, code identifiers, parameters, paths, and commands, such as `macOS`, `LaTeX`, `CPU`, and `read_file()`.
 
 - Remove copied font settings, colors, redundant blank lines, and other editor artifacts. Check heading levels, numbering, terminology, formula syntax, figure paths, and punctuation before delivery.
 
