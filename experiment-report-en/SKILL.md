@@ -37,6 +37,8 @@ Create or revise an English Markdown experiment report from the user's assignmen
 
 ## Markdown and prose
 
+- Follow SI spacing conventions in prose, tables, and figure labels. Leave one space between a number and its unit symbol, including for information units, as in `4 s`, `3 MiB`, `100 Mbit/s`, and `25 °C`. Keep prefixes attached to units. For plane angles, attach °, ′, and ″ directly to the number, as in `30°22′8″`. In LaTeX, use a thin space and upright unit symbols, as in `$4\,\mathrm{s}$`. Preserve literal syntax in code, command-line arguments, and configuration values such as `timeout=4s`.
+
 - Use standard Markdown. Keep one main idea per paragraph and use lists for parallel findings or steps. Put exactly one blank line between sibling list items, including nested lists.
 
 - End complete sentences in ordinary paragraphs and list items with an English period `.`. Do not append a full stop to headings, short table cells, standalone formulas, code, paths, or verbatim quotations merely to satisfy this rule.

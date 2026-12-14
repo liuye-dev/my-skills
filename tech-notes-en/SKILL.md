@@ -45,6 +45,8 @@ Use only the sections the material needs. Explicit user instructions take preced
 
 ## Markdown and prose
 
+- Follow SI spacing conventions in prose, tables, and figure labels. Leave one space between a number and its unit symbol, including for information units, as in `4 s`, `3 MiB`, `100 Mbit/s`, and `25 °C`. Keep prefixes attached to units. For plane angles, attach °, ′, and ″ directly to the number, as in `30°22′8″`. In LaTeX, use a thin space and upright unit symbols, as in `$4\,\mathrm{s}$`. Preserve literal syntax in code, command-line arguments, and configuration values such as `timeout=4s`.
+
 - Use standard Markdown by default. Use platform-specific HTML only when explicitly requested.
 
 - Remove copied font settings, colors, fixed font sizes, redundant blank lines, and other formatting artifacts.
