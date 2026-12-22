@@ -43,7 +43,7 @@ Create or revise a Chinese Markdown experiment report from the user's assignment
 
 - Follow SI spacing conventions in prose, tables, and figure labels. Leave one space between a number and its unit symbol, including for information units, as in `4 s`, `3 MiB`, `100 Mbit/s`, and `25 °C`. Keep prefixes attached to units. For plane angles, attach °, ′, and ″ directly to the number, as in `30°22′8″`. In LaTeX, use a thin space and upright unit symbols, as in `$4\,\mathrm{s}$`. Preserve literal syntax in code, command-line arguments, and configuration values such as `timeout=4s`.
 
-- Use standard Markdown. Keep one main idea per paragraph and use lists for parallel findings or steps. Put exactly one blank line between sibling list items, including nested lists.
+- Use standard Markdown. Keep one main idea per paragraph and use lists for parallel findings or steps. For ordered and unordered lists, choose one style for all sibling items at each nesting level. Use a tight list (no blank lines between items) for simple enumerations of short items. If any item includes an explanation, a continuation paragraph, a formula, an image, a code block, or a nested list, use a loose list (exactly one blank line between items). Preserve indentation and keep supporting blocks attached to their parent item.
 
 - End complete sentences in ordinary paragraphs and list items with a Chinese full stop `。`. Do not append a full stop to headings, short table cells, standalone formulas, code, paths, or verbatim quotations merely to satisfy this rule.
 

@@ -59,13 +59,13 @@ Use only the sections the material needs. Explicit user instructions take preced
 
 ## Lists
 
-Use loose-list formatting for every ordered and unordered list in generated or revised notes.
+For ordered and unordered lists, choose one style for all sibling items at each nesting level.
 
-- Place exactly one blank line between consecutive sibling list items.
+- Use a tight list for simple enumerations of short items. Leave no blank lines between sibling items.
 
-- Treat each list item as a complete block. Keep continuation paragraphs, formulas, code blocks, and nested lists attached to their parent item, then place the blank line before the next sibling item.
+- Use a loose list if any item includes an explanation, a continuation paragraph, a formula, an image, a code block, or a nested list. Leave exactly one blank line between sibling items.
 
-- Apply the rule at every nesting level while preserving indentation. Do not insert list-spacing blank lines inside fenced code blocks, Markdown tables, or other non-list structures.
+- Preserve indentation and keep supporting blocks attached to their parent item. Do not insert list-spacing blank lines inside fenced code blocks, Markdown tables, or other non-list structures.
 
 ## Headings
 
