@@ -45,6 +45,8 @@ Use only the sections the material needs. Explicit user instructions take preced
 
 ## Markdown and prose
 
+- In prose, tables, and figure labels, use ASCII commas to group the integer part of numbers with four or more integer digits in threes from the right. Write `8,495` and `123,456,789` in plain text and `$8{,}495$` and `$123{,}456{,}789$` in LaTeX. Never group fractional digits. Preserve years, identifiers, version numbers, code, commands, configuration values, and verbatim quotations.
+
 - Follow SI spacing conventions in prose, tables, and figure labels. Leave one space between a number and its unit symbol, including for information units, as in `4 s`, `3 MiB`, `100 Mbit/s`, and `25 °C`. Keep prefixes attached to units. For plane angles, attach °, ′, and ″ directly to the number, as in `30°22′8″`. In LaTeX, use a thin space and upright unit symbols, as in `$4\,\mathrm{s}$`. Preserve literal syntax in code, command-line arguments, and configuration values such as `timeout=4s`.
 
 - Use standard Markdown by default. Use platform-specific HTML only when explicitly requested.
